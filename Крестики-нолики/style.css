@@ -1,0 +1,102 @@
+:root {
+  --bg: #fdf6f0;
+  --text: #5c4b4b;
+  --cell-bg: #fffaf7;
+  --hover: #f2e8e0;
+  --accent: #d8a7b1;
+}
+
+body.dark {
+  --bg: #2e2b2b;
+  --text: #f5e9e0;
+  --cell-bg: #3a3636;
+  --hover: #4a4444;
+  --accent: #e8c3c9;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  padding: 20px;
+  transition: background 0.3s, color 0.3s;
+}
+
+h1 {
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.theme-toggle {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.setup input,
+.setup select {
+  margin: 5px;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--cell-bg);
+  color: var(--text);
+}
+
+.game {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 10px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  background: var(--cell-bg);
+  font-size: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.2s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.cell:hover {
+  background: var(--hover);
+}
+
+.status {
+  font-size: 20px;
+  margin: 10px;
+}
+
+.reset,
+#startGame {
+  padding: 10px 20px;
+  background: var(--accent);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.reset:hover,
+#startGame:hover {
+  background: #c48c96;
+}
+
+.scoreboard {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 10px;
+  font-weight: 500;
+}
